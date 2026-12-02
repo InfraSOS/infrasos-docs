@@ -66,9 +66,58 @@ under 365 Command: [Reporting](../365-command/reporting.md), [Security](../365-c
 Until a tenant has granted access, reports show **sample data** so you can see what the app looks
 like. Once access is granted, they switch to your real tenant on the next load.
 
+## How to upgrade
+
+IT Admin Pro is free to use. The paid features are unlocked by a subscription that is **shared with
+the [365 Command](../365-command/index.md) web console**, so you subscribe once and use either
+surface.
+
+What the paid plans add:
+
+- **Export** every report to CSV, HTML or PDF
+- **Bulk operations** against a whole list of users at once
+- **Onboarding and offboarding** wizards for starters and leavers
+- **Alerts** and **scheduled Excel reports**
+- **MSP Global View** and multi-tenant management
+
+To upgrade:
+
+1. In the app, open **Pick a plan** - it appears on any paid feature's preview, and on the plan
+   banner at the top of the app.
+2. Choose a plan and start your **free trial**, or subscribe. This opens the Microsoft commercial
+   marketplace listing, where the purchase completes.
+3. Billing runs **through the Microsoft commercial marketplace**, so the subscription appears on your
+   existing Microsoft bill. There is no separate invoice from InfraSOS.
+4. The app picks up the subscription automatically, usually within a few minutes, and the paid
+   features switch from preview to live.
+
+To change or cancel a plan later, use **Manage plan** in the app or in the web console. A change in
+one surface applies to both.
+
+!!! note "Upgrading from Teams mobile"
+    Microsoft does not allow in-app purchases in the Teams mobile clients, so **Pick a plan** points
+    you to finish the purchase on Teams **desktop or web**, or in the
+    [365 Command](../365-command/index.md) web console. Once subscribed, every surface, mobile
+    included, shows the paid features.
+
+## Contact and support
+
+We are happy to help with setup, access, or anything that is not behaving as you expect.
+
+- **Email:** [support@infrasos.com](mailto:support@infrasos.com)
+- **Contact form:** [infrasos.com/contacts](https://infrasos.com/contacts/)
+- **Documentation:** these guides, plus the full feature guides under
+  [365 Command](../365-command/index.md)
+
+When you get in touch, a short note on what you expected and what happened instead, and a screenshot
+of the page if the problem is on screen, gets us to an answer fastest. If it relates to a specific
+tenant or user, include the tenant name so we can look in the right place.
+
 ## Where to start
 
 - Names in some reports showing as long codes, or **All SharePoint Files** reporting a site could
   not be found: [Showing real names in reports](showing-real-names.md).
 - The full feature guides: under [365 Command](../365-command/index.md).
 - How permissions and the read/manage split work: [365 Command Permissions](../365-command/permissions.md).
+- Unlock the paid features: [How to upgrade](#how-to-upgrade).
+- A question or a problem: [Contact and support](#contact-and-support).
